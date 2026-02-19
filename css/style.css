@@ -586,8 +586,12 @@ h4 {
 
 .trust-item strong {
   display: block;
-  font-size: 1.1rem;
+  font-size: 2.8rem;
   color: var(--text-primary);
+  line-height: 1.1;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 800;
+  letter-spacing: -0.5px;
 }
 
 .trust-item span {
@@ -596,9 +600,11 @@ h4 {
 }
 
 .count-up {
-  font-family: var(--font-heading);
-  font-size: 1.3rem;
+  font-family: 'Outfit', sans-serif;
+  font-size: 3rem;
   color: var(--primary);
+  font-weight: 800;
+  letter-spacing: -0.5px;
 }
 
 /* ========== ABOUT PREVIEW ========== */

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <!-- PLACEHOLDER: Replace all URLs with actual domain -->
+  <url><loc>https://www.drjanitsary.hu/</loc><lastmod>2024-01-01</lastmod><changefreq>monthly</changefreq><priority>1.0</priority><xhtml:link rel="alternate" hreflang="hu" href="https://www.drjanitsary.hu/"/><xhtml:link rel="alternate" hreflang="en" href="https://www.drjanitsary.hu/en/"/></url>
+  <url><loc>https://www.drjanitsary.hu/about.html</loc><lastmod>2024-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.drjanitsary.hu/services.html</loc><lastmod>2024-01-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.drjanitsary.hu/patient-info.html</loc><lastmod>2024-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.drjanitsary.hu/contact.html</loc><lastmod>2024-01-01</lastmod><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://www.drjanitsary.hu/gallery.html</loc><lastmod>2024-01-01</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://www.drjanitsary.hu/privacy.html</loc><lastmod>2024-01-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.drjanitsary.hu/impressum.html</loc><lastmod>2024-01-01</lastmod><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://www.drjanitsary.hu/en/</loc><lastmod>2024-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.drjanitsary.hu/en/about.html</loc><lastmod>2024-01-01</lastmod><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://www.drjanitsary.hu/en/services.html</loc><lastmod>2024-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.drjanitsary.hu/en/contact.html</loc><lastmod>2024-01-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>

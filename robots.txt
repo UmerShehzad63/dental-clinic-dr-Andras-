@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.drjanitsary.hu/sitemap.xml
+
+# PLACEHOLDER: Update domain when final domain is configured
